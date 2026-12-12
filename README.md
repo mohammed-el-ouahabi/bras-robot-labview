@@ -50,7 +50,7 @@ angle(i) = angle_départ + i x (angle_final - angle_départ) / (N - 1)      avec
 
 1. Installer LabVIEW et le toolkit LINX (via VI Package Manager).
 2. Charger le firmware LINX sur l'Arduino Mega avec le *LINX Firmware Wizard*.
-3. Ouvrir le VI du dossier `labview/`, choisir le bon port COM et lancer.
+3. Ouvrir [`labview/bras_robot.vi`](labview/bras_robot.vi), choisir le bon port COM et lancer.
 
 ---
 Mohammed EL OUAHABI · [LinkedIn](https://www.linkedin.com/in/mohammed-el-ouahabi)
