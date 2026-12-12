@@ -1,6 +1,6 @@
 # Bras robotisé à quatre servomoteurs piloté sous LabVIEW
 
-Projet LabVIEW (module HAE705) du Master 1 EEA parcours Robotique, Université de Montpellier, 2026/2027.
+Projet LabVIEW (module HAE705) du Master 1 EEA parcours Robotique, Université de Montpellier, 2026/2027, réalisé en binôme avec **Dayan Ammoury**.
 
 Un bras à quatre servomoteurs (base, épaule 1, épaule 2 et pince) est commandé depuis une interface LabVIEW. La communication avec la carte Arduino Mega 2560 passe par le toolkit **LINX** (MakerHub). Le programme a deux modes : un mode manuel où on bouge chaque articulation avec un curseur, et un mode apprentissage où on enregistre des positions pour les rejouer ensuite.
 
